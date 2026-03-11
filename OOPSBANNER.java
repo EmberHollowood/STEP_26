@@ -1,11 +1,24 @@
 public class OOPSBANNER {
+    
+    public static String[] getO() {
+        return new String[]{"   ***   ", " **   ** ", "**     **", "**     **", "**     **", " **   ** ", "   ***   "};
+    }
+    
+    public static String[] getP() {
+        return new String[]{"   ***    ", " **   **  ", "**      **", "**      **", "**      **", " **   **  ", "   ***    "};
+    }
+    
+    public static String[] getS() {
+        return new String[]{"*********  ", "**     **  ", "**     **  ", "** ** **   ", "**         ", "**         ", "**         "};
+    }
+    
     public static void main(String[] args) {
-        System.out.println("OOPS using optimized array initialization with String.join():\n");
+        System.out.println("OOPS using modular helper methods:\n");
         
-        String[] part1 = {"   ***   ", " **   ** ", "**     **", "**     **", "**     **", " **   ** ", "   ***   "};
-        String[] part2 = {"   ***    ", " **   **  ", "**      **", "**      **", "**      **", " **   **  ", "   ***    "};
-        String[] part3 = {"*********  ", "**     **  ", "**     **  ", "** ** **   ", "**         ", "**         ", "**         "};
-        String[] part4 = {"   ***** ", " **     ", "**       ", "  ***** ", "      **", " **   ** ", "  ***** "};
+        String[] part1 = getO();
+        String[] part2 = getP();
+        String[] part3 = getS();
+        String[] part4 = getS();
         
         String[] bannerLines = new String[7];
         for (int i = 0; i < 7; i++) {
