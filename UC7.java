@@ -37,7 +37,6 @@ public class UC7 {
 
     public static void main(String[] args) {
         CharacterPatternMap patternMap = new CharacterPatternMap();
-
         patternMap.add(new CharacterPattern('O', new String[]{
                 "   ***   ",
                 " **   ** ",
@@ -69,9 +68,6 @@ public class UC7 {
         }));
 
         String word = "OOPS";
-        System.out.println("UC7: Object-oriented CharacterPattern storage\n");
-        System.out.println("Rendering: " + word + "\n");
-
         String[] rendered = buildBanner(word, patternMap);
         for (String line : rendered) {
             System.out.println(line);
@@ -83,22 +79,21 @@ public class UC7 {
             return new String[0];
         }
 
-        final int height = 7;
-        String[] output = new String[height];
+        int height = 7;
+        String[] banner = new String[height];
 
         for (int row = 0; row < height; row++) {
-            StringBuilder lineBuilder = new StringBuilder();
+            StringBuilder builder = new StringBuilder();
             for (char ch : word.toCharArray()) {
                 CharacterPattern cp = patternMap.get(ch);
                 String[] pattern = cp != null ? cp.getPattern() : new String[]{
-                        "         ", "         ", "         ",
-                        "         ", "         ", "         ", "         "
+                        "         ", "         ", "         ", "         ", "         ", "         ", "         "
                 };
-                lineBuilder.append(pattern[row]).append(" ");
+                builder.append(pattern[row]).append(" ");
             }
-            output[row] = lineBuilder.toString();
+            banner[row] = builder.toString();
         }
 
-        return output;
+        return banner;
     }
 }
