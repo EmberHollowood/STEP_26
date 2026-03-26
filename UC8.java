@@ -34,8 +34,6 @@ public class UC8 {
             "**         ",
             "**         "
         });
-
-        // Add more character patterns here as needed for scalability.
     }
 
     public static void main(String[] args) {
